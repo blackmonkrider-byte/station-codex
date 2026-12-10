@@ -1,7 +1,6 @@
 {
-    "Stationfall Codex": "my_guide_app",
-    "Stationfall Codex": "my_guide_app",
-    "start_url": ".",
+    "name": "Stationfall Codex",
+    "short_name": "Stationfall Codex",
     "display": "standalone",
     "background_color": "#0D1117",
     "theme_color": "#0D1117",

@@ -2,19 +2,109 @@
   "tunnel_rat": {
     "title_en": "Tunnel Rat",
     "title_ru": "Туннельная крыса (Tunnel Rat)",
-    "desc_en": "Character may move through Vents without spending extra action points and ignores Hazard tokens in vents.",
-    "desc_ru": "Персонаж может перемещаться по вентиляции без траты дополнительных очков действий и игнорирует жетоны угроз в ней."
+    "desc_en": "Character may Step through Vents between connected Sections.",
+    "desc_ru": "Персонаж может перемещаться (Step) через вентиляционные шахты между соединенными отсеками."
   },
-  "zero_g": {
-    "title_en": "Zero Gravity",
-    "title_ru": "Невесомость (Zero-G)",
-    "desc_en": "Moving between unpowered sections costs +1 Action Point unless equipped with Magnetic Boots.",
-    "desc_ru": "Перемещение между обесточенными отсеками стоит +1 очко действия, если нет магнитных ботинок."
+  "conspirator": {
+    "title_en": "Conspirator",
+    "title_ru": "Заговорщик (Conspirator)",
+    "desc_en": "A Live Character with at least one of your Influence cubes on their card, and no other player has more Influence cubes there. Your Live PC is also your Conspirator.",
+    "desc_ru": "Живой персонаж (Live), на карте которого есть хотя бы один ваш куб влияния, и ни у кого из других игроков там нет больше кубов. Ваш живой ГП (PC) также является вашим заговорщиком."
   },
-  "venting": {
-    "title_en": "Venting",
-    "title_ru": "Разгерметизация (Venting)",
-    "desc_en": "Removes all Oxygen tokens from the section. Characters without a Space Suit take 1 Ashphyxiation damage.",
-    "desc_ru": "Удаляет весь кислород из отсека. Персонажи без скафандра получают 1 урон от удушья."
+  "pc": {
+    "title_en": "Player Character (PC)",
+    "title_ru": "Персонаж игрока (PC / ГП)",
+    "desc_en": "A Character whose Secret Identity has been Revealed by a player.",
+    "desc_ru": "Персонаж, чья тайная личность была раскрыта (Reveal) игроком."
+  },
+  "bc": {
+    "title_en": "Bonus Character (BC)",
+    "title_ru": "Бонусный персонаж (BC / БП)",
+    "desc_en": "The second Identity card kept rotated 180 degrees in secret, scoring Friend or Grudge points at Stationfall.",
+    "desc_ru": "Вторая карта личности, которую игрок держит втайне перевернутой на 180 градусов. Приносит очки друга или врага при крушении станции."
+  },
+  "kompromat": {
+    "title_en": "Kompromat",
+    "title_ru": "Компромат (Kompromat)",
+    "desc_en": "Spend during your Activate phase to perform 1 Action with the indicated Character. If used on a PC, they may refuse and become Suspect.",
+    "desc_ru": "Сбросьте в фазу активации, чтобы выполнить 1 действие указанным персонажем. Если применить на чужого PC, тот может отказаться, но станет Подозреваемым (Suspect)."
+  },
+  "bribe": {
+    "title_en": "Bribe",
+    "title_ru": "Взятка (Bribe)",
+    "desc_en": "Place on a Live Unescaped Character card once per turn to perform 1 Free Action with them. Cannot be used on your own PC.",
+    "desc_ru": "Положите на карту живого не сбежавшего персонажа раз за ход, чтобы выполнить им 1 бесплатное действие. Нельзя применить на своего PC."
+  },
+  "exhausted": {
+    "title_en": "Exhausted",
+    "title_ru": "Истощенный (Exhausted)",
+    "desc_en": "A Character with an Activation disc on their card at the start of the Activate phase. Exhausted Characters get 1 Action instead of 2.",
+    "desc_ru": "Персонаж, на карте которого уже лежит диск активации в начале фазы активации. Истощенный персонаж получает 1 действие вместо 2."
+  },
+  "abandon_ship": {
+    "title_en": "Abandon Ship",
+    "title_ru": "Покинуть корабль (Abandon Ship)",
+    "desc_en": "Triggered when Minute marker reaches 1, via Bridge action, Blackout, or Project X. Removes all Locks and allows Pods with this requirement to launch.",
+    "desc_ru": "Активируется на 1-й минуте, действием на Мостике, при Блэкауте или выходе Проекта X. Снимает все замки и разрешает запуск спасательных капсул."
+  },
+  "stationfall": {
+    "title_en": "Stationfall",
+    "title_ru": "Крушение станции (Stationfall)",
+    "desc_en": "The end of the game when the station burns up in the atmosphere. Triggered at Minute 0 or by Antimatter detonation on board.",
+    "desc_ru": "Конец игры, когда станция сгорает в атмосфере. Наступает на 0-й минуте или при взрыве антиматерии на борту."
+  },
+  "down": {
+    "title_en": "Down & Live",
+    "title_ru": "Выведен из строя (Down) и Жив (Live)",
+    "desc_en": "Characters that are not Down or Annihilated are Live. A Down Character may not be Influenced, take Actions, or be Activated, but still Possesses Items. Can be Revived (Nanogel) or Repaired (Robots).",
+    "desc_ru": "Персонажи, которые не Down и не Уничтожены, считаются Живыми (Live). Персонаж Down не может получать влияние, активироваться или действовать, но сохраняет свои предметы. Можно оживить (Наногель) или починить (Роботов)."
+  },
+  "escaped": {
+    "title_en": "Escaped & Unescaped",
+    "title_ru": "Сбежавший (Escaped) и Не сбежавший",
+    "desc_en": "Characters, Items, and Data in the Mesosphere have Escaped (Live or Down). Players cannot Influence, Activate, Renegotiate, or perform Actions with or against Escaped entities.",
+    "desc_ru": "Персонажи, предметы и данные в Мезосфере считаются сбежавшими (живыми или Down). Игроки не могут влиять, активировать или совершать действия со сбежавшими объектами."
+  },
+  "annihilated": {
+    "title_en": "Annihilation",
+    "title_ru": "Уничтожение (Annihilation)",
+    "desc_en": "Removed from the game along with all Possessed Items. Never counts as Escaped. Counts as Down and Unescaped for scoring.",
+    "desc_ru": "Удаляется из игры вместе со всеми предметами. Никогда не считается сбежавшим. При подсчете очков считается Down и не сбежавшим."
+  },
+  "colocated": {
+    "title_en": "Colocated",
+    "title_ru": "В одном отсеке (Colocated)",
+    "desc_en": "Components in the same Section. A Character is not Colocated with themselves, but is Colocated with their Possessions.",
+    "desc_ru": "Компоненты, находящиеся в одном и том же отсеке. Персонаж не считается в одном отсеке сам с собой, но находится вместе со своими вещами."
+  },
+  "blackout": {
+    "title_en": "Blackout",
+    "title_ru": "Блэкаут (Blackout)",
+    "desc_en": "Occurs when 2+ Power Sections are Damaged. All Sections become Dark, Release Project X and Trigger Abandon Ship (without removing Locks). Console and Section Actions are disabled except Timed Launch and Airlock. Humans and Robots gain Breach.",
+    "desc_ru": "Наступает при повреждении 2+ энергоотсеков. Все отсеки становятся Темными, выпускается Проект X и объявляется Покинуть корабль (без снятия замков). Отключаются все действия отсеков и консолей, кроме Запуска по таймеру и Шлюза."
+  },
+  "guilty": {
+    "title_en": "Suspect & Guilty",
+    "title_ru": "Подозреваемый (Suspect) и Виновный (Guilty)",
+    "desc_en": "Downing a Human in a Lit Section with Cameras ON, or refusing a Kompromat, makes an Innocent player Suspect. If a player Transmits Evidence to Authorities, all Suspect players become Guilty. A Guilty player cannot win unless their Escaped PC Delivers Evidence to Authorities at Stationfall.",
+    "desc_ru": "Выведение человека из строя в освещенном отсеке при включенных камерах или отказ от компромата делает невиновного Подозреваемым. Если кто-то передает Улики (Evidence) властям, все Подозреваемые становятся Виновными. Виновный не может победить, если его сбежавший PC не доставит Улики властям при Stationfall."
+  },
+  "bludgeon": {
+    "title_en": "Bludgeon",
+    "title_ru": "Дубинка (Bludgeon)",
+    "desc_en": "Item used to Attack or Rob Robots and Unhelmeted Humans, or Sabotage Sections.",
+    "desc_ru": "Предмет, используемый для атаки или ограбления роботов и людей без шлема, а также для саботажа отсеков."
+  },
+  "gun": {
+    "title_en": "Gun",
+    "title_ru": "Оружие (Gun)",
+    "desc_en": "Item used to Attack or Rob any Live Character (including Helmeted Humans) or Monster, and to Sabotage Sections.",
+    "desc_ru": "Предмет, позволяющий атаковать или ограбить любого живого персонажа (включая людей в шлемах) или монстра, а также саботировать отсеки."
+  },
+  "nanogel": {
+    "title_en": "Nanogel",
+    "title_ru": "Наногель (Nanogel)",
+    "desc_en": "Item with 2 charges used to Revive a Down Colocated Human, Robot, or Monster (provided they won't immediately become Down again from a Hazard).",
+    "desc_ru": "Предмет на 2 заряда, позволяющий оживить (Revive) находящегося в том же отсеке человека, робота или монстра (если они не упадут снова от угрозы в отсеке)."
   }
 }
