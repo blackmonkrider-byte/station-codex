@@ -106,5 +106,41 @@
     "title_ru": "Наногель (Nanogel)",
     "desc_en": "Item with 2 charges used to Revive a Down Colocated Human, Robot, or Monster (provided they won't immediately become Down again from a Hazard).",
     "desc_ru": "Предмет на 2 заряда, позволяющий оживить (Revive) находящегося в том же отсеке человека, робота или монстра (если они не упадут снова от угрозы в отсеке)."
+  },
+  "officer": {
+    "title_en": "Officer",
+    "title_ru": "Офицер (Officer)",
+    "desc_en": "Character Ability allowing them to Step through Locks (removing them), trigger Abandon Ship, Bridge Launch, Self-Destruct, and Release Project X. Cannot move through Locks during Blackout.",
+    "desc_ru": "Способность персонажа проходить сквозь замки (снимая их), объявлять «Покинуть корабль», запускать капсулы с Мостика, запускать самоуничтожение и выпускать Проект X. Не работает при Блэкауте."
+  },
+  "antimatter": {
+    "title_en": "Antimatter",
+    "title_ru": "Антиматерия (Antimatter)",
+    "desc_en": "Item starting in Magnetic Containment. Moving it outside Magnetic Containment or triggering Self-Destruct arms it (red side up, triggers Abandon Ship, detonates in 4 Minutes or at Stationfall).",
+    "desc_ru": "Предмет, стартующий в Магнитной ловушке. Вынос за её пределы или запуск самоуничтожения взводит её (красной стороной вверх, объявляет «Покинуть корабль», взрыв через 4 минуты или при Stationfall)."
+  },
+  "contamination": {
+    "title_en": "Contamination",
+    "title_ru": "Заражение (Contamination)",
+    "desc_en": "Token taking up an Item slot (max 1 per Character). If at Item Limit, must immediately Drop an Item (free). Removed only via Decontaminate in Tanks.",
+    "desc_ru": "Жетон, занимающий ячейку предмета (максимум 1 на персонажа). Если лимит заполнен, персонаж обязан немедленно сбросить 1 предмет (бесплатно). Снимается только Дезактивацией в Баках (Tanks)."
+  },
+  "hazard": {
+    "title_en": "Hazards (Asphyxiation & Fire)",
+    "title_ru": "Угрозы: Удушье и Пожар (Hazards)",
+    "desc_en": "Makes Unhelmeted Humans in the Section Down and prevents Reviving them there. Fire also Damages the Section. Removed via Hazard Suppression console action (except Outer Space Asphyxiation). Asphyxiation cancels Fire.",
+    "desc_ru": "Переводит людей без шлема в отсеке в состояние Down и запрещает их оживление там. Пожар также повреждает сам отсек. Снимаются действием консоли «Подавление угроз» (кроме удушья в открытом космосе). Удушье тушит пожар."
+  },
+    "eligibility": {
+    "title_en": "Bot Eligibility",
+    "title_ru": "Допустимость цели бота (Eligibility)",
+    "desc_en": "Bots only consider Characters, Sections, or Items if they can legally perform the Manoeuvre right now. Damaged Sections, full Pods, or Helmeted Humans (if Bot only has a Bludgeon) are ignored.",
+    "desc_ru": "Боты рассматривают персонажей, отсеки или предметы только если действие выполнимо прямо сейчас по правилам. Поврежденные отсеки, полные капсулы или люди в шлемах (если у бота только дубинка) игнорируются."
+  },
+  "breach": {
+    "title_en": "Breach (Bot Ability)",
+    "title_ru": "Пролом (Breach — способность ботов)",
+    "desc_en": "Any Character activated by a Bot gains Breach during their Activation: spend 1 Action to remove an adjacent Lock (unless another Ability like Officer is more action-efficient).",
+    "desc_ru": "Любой персонаж, активированный ботом, получает на время активации способность Пролом: потратьте 1 действие, чтобы снять соседний замок (если другая способность вроде Офицера не эффективнее)."
   }
 }
