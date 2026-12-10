@@ -1,0 +1,54 @@
+[
+  {
+    "id": "card_1",
+    "tab": "cards",
+    "category_en": "Character",
+    "category_ru": "Персонаж",
+    "image": "",
+    "title_en": "Astrochimp",
+    "title_ru": "Астрошимпанзе",
+    "short_en": "Agile maintenance primate with Tunnel Rat ability.",
+    "short_ru": "Ловкий примат-техник со способностью Tunnel Rat.",
+    "full_en": "Starts in Engineering.\n\nPassive: [[tunnel_rat|Tunnel Rat]] — can freely navigate station vents.\n\nWeakness: Cannot use heavy firearms.",
+    "full_ru": "Начинает в Инженерном отсеке.\n\nПассивно: [[tunnel_rat|Tunnel Rat]] — свободно перемещается по вентиляции станции.\n\nСлабость: Не может использовать тяжелое оружие."
+  },
+  {
+    "id": "card_2",
+    "tab": "cards",
+    "category_en": "Monster",
+    "category_ru": "Монстр",
+    "image": "",
+    "title_en": "Void Stalker",
+    "title_ru": "Сталкер Пустоты",
+    "short_en": "Hunts in Zero Gravity and ambushes from vents.",
+    "short_ru": "Охотится в невесомости и атакует из вентиляции.",
+    "full_en": "Immune to [[venting|Venting]] and [[zero_g|Zero Gravity]].\n\nUses [[tunnel_rat|Tunnel Rat]] rules when moving between decks.",
+    "full_ru": "Невосприимчив к [[venting|Разгерметизации]] и [[zero_g|Невесомости]].\n\nИспользует правила [[tunnel_rat|Tunnel Rat]] при перемещении между палубами."
+  },
+  {
+    "id": "ref_1",
+    "tab": "reference",
+    "category_en": "Action Reference",
+    "category_ru": "Памятка действий",
+    "image": "",
+    "title_en": "Airlock & Venting",
+    "title_ru": "Шлюз и разгерметизация",
+    "short_en": "Quick rules for depressurizing rooms.",
+    "short_ru": "Краткая памятка по сбросу кислорода в отсеках.",
+    "full_en": "Activating an Airlock triggers [[venting|Venting]] in the connected room and creates [[zero_g|Zero Gravity]] conditions.",
+    "full_ru": "Активация шлюза вызывает [[venting|Разгерметизацию]] в смежном отсеке и создает условия [[zero_g|Невесомости]]."
+  },
+  {
+    "id": "rule_1",
+    "tab": "rules",
+    "category_en": "Core Rules",
+    "category_ru": "Базовые правила",
+    "image": "",
+    "title_en": "Movement & Vents",
+    "title_ru": "Перемещение и вентиляция",
+    "short_en": "How characters move across the station.",
+    "short_ru": "Как персонажи перемещаются по станции.",
+    "full_en": "Standard movement costs 1 AP. Entering vents requires a check unless you have [[tunnel_rat|Tunnel Rat]].",
+    "full_ru": "Обычное перемещение стоит 1 ОД. Вход в вентиляцию требует проверки, если у вас нет способности [[tunnel_rat|Tunnel Rat]]."
+  }
+]

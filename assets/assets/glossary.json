@@ -1,0 +1,20 @@
+{
+  "tunnel_rat": {
+    "title_en": "Tunnel Rat",
+    "title_ru": "Туннельная крыса (Tunnel Rat)",
+    "desc_en": "Character may move through Vents without spending extra action points and ignores Hazard tokens in vents.",
+    "desc_ru": "Персонаж может перемещаться по вентиляции без траты дополнительных очков действий и игнорирует жетоны угроз в ней."
+  },
+  "zero_g": {
+    "title_en": "Zero Gravity",
+    "title_ru": "Невесомость (Zero-G)",
+    "desc_en": "Moving between unpowered sections costs +1 Action Point unless equipped with Magnetic Boots.",
+    "desc_ru": "Перемещение между обесточенными отсеками стоит +1 очко действия, если нет магнитных ботинок."
+  },
+  "venting": {
+    "title_en": "Venting",
+    "title_ru": "Разгерметизация (Venting)",
+    "desc_en": "Removes all Oxygen tokens from the section. Characters without a Space Suit take 1 Ashphyxiation damage.",
+    "desc_ru": "Удаляет весь кислород из отсека. Персонажи без скафандра получают 1 урон от удушья."
+  }
+}
