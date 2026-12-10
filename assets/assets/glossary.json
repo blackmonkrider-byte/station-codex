@@ -142,5 +142,30 @@
     "title_ru": "Пролом (Breach — способность ботов)",
     "desc_en": "Any Character activated by a Bot gains Breach during their Activation: spend 1 Action to remove an adjacent Lock (unless another Ability like Officer is more action-efficient).",
     "desc_ru": "Любой персонаж, активированный ботом, получает на время активации способность Пролом: потратьте 1 действие, чтобы снять соседний замок (если другая способность вроде Офицера не эффективнее)."
+  },
+    "nimble": {
+    "title_en": "Nimble",
+    "title_ru": "Проворный (Nimble)",
+    "desc_en": "When Stepping, this Character ignores Locks and may Step through occupied or Damaged Sections without stopping.",
+    "desc_ru": "При перемещении (Step) этот персонаж игнорирует замки и может проходить сквозь занятые или поврежденные отсеки без остановки."
+  },
+  "helpful": {
+    "title_en": "Helpful",
+    "title_ru": "Услужливый (Helpful)",
+    "desc_en": "Requires 1 fewer Influence cube to become a Conspirator (becomes a Conspirator with just 1 cube if tied or ahead).",
+    "desc_ru": "Требует на 1 куб влияния меньше, чтобы стать Заговорщиком (достаточно всего 1 куба при равенстве или лидерстве)."
+  },
+  "paranoid": {
+    "title_en": "Paranoid",
+    "title_ru": "Параноик (Paranoid)",
+    "desc_en": "Other players cannot place Influence cubes on this Character (only their Reveal Power or self-influence works).",
+    "desc_ru": "Другие игроки не могут выкладывать кубы влияния на этого персонажа."
+  },
+  "hacker": {
+    "title_en": "Hacker",
+    "title_ru": "Хакер (Hacker)",
+    "desc_en": "May perform Console Actions and Copy/Delete Data remotely from any undamaged Section with a Console icon.",
+    "desc_ru": "Может выполнять действия консолей, а также копировать и удалять данные удаленно из любого неповрежденного отсека со значком консоли."
   }
+
 }
